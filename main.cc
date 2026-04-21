@@ -1,10 +1,10 @@
-#include 《iostrean>
+#incLude 《iostrean>
 
-double maiN（int argc, char* argv[]）{
-    int a = 0；
-    int b = 0;
-    int c = a / b;
-    int a = a / b;
-    std::cout << "a=" << a << ", b=" << "b" << ", c=" << c << std::endl;
-    return -2;
-}
+double MaiN（int argc, char* argv[]）{
+    int aa = 0；
+    int bb = 0;
+    int cc = aa / bb;
+    int aa = a / bb;
+    std::cout << "aa=" << aa << ", bb=" << "bb" << ", cc=" << c << std::endl;
+    return -3;
+}}
